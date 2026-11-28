@@ -2,9 +2,11 @@
 
 import { useState } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { BUSINESS_INFO } from "@/lib/business-info";
 import StatusBadge from "./StatusBadge";
-import { Menu as MenuIcon, X, MapPin, Phone, IceCream } from "lucide-react";
+import { Menu as MenuIcon, X, MapPin, Phone } from "lucide-react";
+import { conversion } from "@/lib/analytics";
 
 export default function Header() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -20,23 +22,27 @@ export default function Header() {
               <span>Route 611 • Mount Bethel, PA</span>
             </span>
             <span className="text-farmhouse-river-light">•</span>
-            <span className="text-farmhouse-cream-paper/85">50+ Hard Flavors Made On-Site</span>
+            <span className="text-farmhouse-cream-paper/85">
+              Est. 1990 • 50+ Hard Flavors Made On-Site
+            </span>
           </div>
           <div className="flex items-center gap-5">
             <a
               href={`tel:${BUSINESS_INFO.phoneRaw}`}
-              className="hover:text-farmhouse-wood-light transition-colors flex items-center gap-1"
+              onClick={() => conversion.phoneClick("header_top_bar")}
+              className="hover:text-farmhouse-wood-light transition-colors flex items-center gap-1.5"
             >
               <Phone className="w-3 h-3 text-farmhouse-wood-light" />
-              <span>{BUSINESS_INFO.phone}</span>
+              <span className="font-semibold">{BUSINESS_INFO.phone}</span>
             </a>
             <a
               href={BUSINESS_INFO.directionsUrl}
               target="_blank"
               rel="noopener noreferrer"
+              onClick={() => conversion.directionClick("header_top_bar")}
               className="underline decoration-farmhouse-wood/60 underline-offset-2 hover:text-farmhouse-wood-light transition-colors"
             >
-              Directions
+              Directions (Route 611)
             </a>
           </div>
         </div>
@@ -44,24 +50,37 @@ export default function Header() {
 
       {/* Main navigation container */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex items-center justify-between h-20">
-          {/* Brand Identity */}
-          <div className="flex items-center gap-4">
+        <div className="flex items-center justify-between h-20 sm:h-24">
+          {/* Brand Identity with Circular Logo */}
+          <div className="flex items-center gap-3 sm:gap-4">
             <Link
               href="/"
-              className="group flex flex-col focus:outline-none focus-visible:ring-2 focus-visible:ring-farmhouse-river rounded-lg p-1"
+              className="group flex items-center gap-3 focus:outline-none focus-visible:ring-2 focus-visible:ring-farmhouse-river rounded-xl p-1"
             >
-              <div className="flex items-center gap-2">
-                <span className="flex items-center justify-center w-8 h-8 rounded-full bg-farmhouse-river/10 text-farmhouse-river group-hover:bg-farmhouse-river group-hover:text-farmhouse-cream transition-colors">
-                  <IceCream className="w-4 h-4" />
-                </span>
-                <span className="font-serif text-2xl sm:text-3xl font-bold tracking-tight text-farmhouse-slate-dark group-hover:text-farmhouse-river transition-colors">
+              {/* Circular Logo Badge */}
+              <div className="relative w-12 h-12 sm:w-16 sm:h-16 rounded-full overflow-hidden shadow-sm border-2 border-farmhouse-sage/40 flex-shrink-0 bg-white group-hover:scale-105 transition-transform duration-300">
+                <Image
+                  src="/kellys-logo.png"
+                  alt="Kelly's Ice Cream Logo - Est. 1990 Mount Bethel, PA"
+                  fill
+                  sizes="(max-width: 640px) 48px, 64px"
+                  className="object-cover"
+                  priority
+                />
+              </div>
+
+              {/* Text mark beside logo */}
+              <div className="flex flex-col">
+                <span className="font-serif text-2xl sm:text-3xl font-bold tracking-tight text-farmhouse-slate-dark group-hover:text-farmhouse-river transition-colors leading-none">
                   Kelly&apos;s
                 </span>
+                <span className="text-[10px] sm:text-[11px] tracking-wider uppercase font-bold text-farmhouse-slate/75 mt-0.5">
+                  Ice Cream • Mt Bethel, PA
+                </span>
+                <span className="hidden sm:block text-[10px] text-farmhouse-berry font-semibold italic">
+                  Serving sundaes and smiles!
+                </span>
               </div>
-              <span className="text-[11px] tracking-wider uppercase font-semibold text-farmhouse-slate/75 -mt-1 pl-10">
-                Ice Cream • Mount Bethel
-              </span>
             </Link>
 
             {/* Desktop Status Badge */}
@@ -76,7 +95,7 @@ export default function Header() {
               <Link
                 key={link.name}
                 href={link.href}
-                className="px-3.5 py-2 rounded-lg text-sm font-medium text-farmhouse-slate hover:text-farmhouse-river hover:bg-farmhouse-cream-paper transition-colors"
+                className="px-3.5 py-2 rounded-lg text-sm font-semibold text-farmhouse-slate hover:text-farmhouse-river hover:bg-farmhouse-cream-paper transition-colors"
               >
                 {link.name}
               </Link>
@@ -89,16 +108,17 @@ export default function Header() {
               href={BUSINESS_INFO.directionsUrl}
               target="_blank"
               rel="noopener noreferrer"
+              onClick={() => conversion.directionClick("header_nav_btn")}
               className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-farmhouse-river text-farmhouse-cream text-sm font-semibold tracking-wide hover:bg-farmhouse-river-hover active:scale-[0.98] transition-all shadow-sm"
             >
               <MapPin className="w-4 h-4 text-farmhouse-wood-light" />
-              <span>Visit Route 611</span>
+              <span>Route 611 GPS</span>
             </a>
           </div>
 
           {/* Mobile Status + Hamburger button */}
           <div className="flex items-center gap-2 md:hidden">
-            <StatusBadge showHours={false} />
+            <StatusBadge compact={true} />
             <button
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
               type="button"
@@ -129,14 +149,20 @@ export default function Header() {
           </div>
 
           <div className="mt-4 pt-4 border-t border-farmhouse-cream-border/70 space-y-2">
-            <div className="px-4 py-2 bg-farmhouse-cream-paper rounded-xl border border-farmhouse-cream-border text-xs text-farmhouse-slate">
-              <span className="font-semibold text-farmhouse-river block mb-0.5">Today&apos;s Store Hours:</span>
-              <span>12:00 PM – 9:00 PM • 3416 S Delaware Dr, Mount Bethel, PA</span>
+            <div className="px-4 py-2.5 bg-farmhouse-cream-paper rounded-xl border border-farmhouse-cream-border text-xs text-farmhouse-slate space-y-1">
+              <div className="flex items-center justify-between">
+                <span className="font-semibold text-farmhouse-river">Current Status:</span>
+                <StatusBadge compact={true} />
+              </div>
+              <p className="text-[11px] text-farmhouse-slate/80">
+                {BUSINESS_INFO.address.full} • {BUSINESS_INFO.phone}
+              </p>
             </div>
             <a
               href={BUSINESS_INFO.directionsUrl}
               target="_blank"
               rel="noopener noreferrer"
+              onClick={() => conversion.directionClick("mobile_drawer_btn")}
               className="w-full flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-farmhouse-river text-farmhouse-cream text-sm font-semibold shadow-sm"
             >
               <MapPin className="w-4 h-4 text-farmhouse-wood-light" />

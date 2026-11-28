@@ -41,6 +41,17 @@ const config: Config = {
             dark: "#E8DFC8",
             border: "#E2D9C8",
           },
+          berry: {
+            DEFAULT: "#D47A88",
+            light: "#E8929A",
+            dark: "#B85566",
+            subtle: "#F9ECEE",
+          },
+          sage: {
+            DEFAULT: "#3F584C",
+            light: "#516F60",
+            dark: "#2A3D34",
+          },
         },
       },
       fontFamily: {

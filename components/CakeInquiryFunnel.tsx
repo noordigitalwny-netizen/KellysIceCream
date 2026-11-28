@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { BUSINESS_INFO } from "@/lib/business-info";
+import { conversion } from "@/lib/analytics";
 import {
   Cake,
   CheckCircle2,
@@ -112,6 +113,7 @@ export default function CakeInquiryFunnel() {
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
+    conversion.cakeInquirySubmit(currentSizeObj.name, bottomFlavor, topFlavor);
     setIsSubmitted(true);
   };
 

@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { BUSINESS_INFO } from "@/lib/business-info";
 import { UtensilsCrossed, Navigation, PhoneCall } from "lucide-react";
+import { conversion } from "@/lib/analytics";
 
 export default function MobileUtilityBar() {
   return (
@@ -14,6 +15,7 @@ export default function MobileUtilityBar() {
         {/* Menu Action */}
         <Link
           href="/menu"
+          onClick={() => conversion.menuView("mobile_bottom_bar")}
           className="flex flex-col items-center justify-center py-2 px-1 rounded-xl text-farmhouse-slate hover:text-farmhouse-river active:bg-farmhouse-cream-paper transition-colors group"
         >
           <div className="p-1.5 rounded-lg group-hover:bg-farmhouse-river/10 transition-colors">
@@ -29,6 +31,7 @@ export default function MobileUtilityBar() {
           href={BUSINESS_INFO.directionsUrl}
           target="_blank"
           rel="noopener noreferrer"
+          onClick={() => conversion.directionClick("mobile_bottom_bar")}
           className="flex flex-col items-center justify-center py-2 px-1 rounded-xl text-farmhouse-slate hover:text-farmhouse-river active:bg-farmhouse-cream-paper transition-colors group"
         >
           <div className="p-1.5 rounded-lg group-hover:bg-farmhouse-wood/20 transition-colors">
@@ -42,6 +45,7 @@ export default function MobileUtilityBar() {
         {/* Call Action */}
         <a
           href={`tel:${BUSINESS_INFO.phoneRaw}`}
+          onClick={() => conversion.phoneClick("mobile_bottom_bar")}
           className="flex flex-col items-center justify-center py-2 px-1 rounded-xl text-farmhouse-slate hover:text-farmhouse-river active:bg-farmhouse-cream-paper transition-colors group"
         >
           <div className="p-1.5 rounded-lg group-hover:bg-farmhouse-rust/10 transition-colors">

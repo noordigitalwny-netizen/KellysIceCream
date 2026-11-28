@@ -12,6 +12,65 @@ const nextConfig = {
       },
     ],
   },
+  async redirects() {
+    return [
+      {
+        source: "/menu.pdf",
+        destination: "/menu",
+        permanent: true,
+      },
+      {
+        source: "/attractions",
+        destination: "/explore",
+        permanent: true,
+      },
+      {
+        source: "/attractions.html",
+        destination: "/explore",
+        permanent: true,
+      },
+      {
+        source: "/about",
+        destination: "/story",
+        permanent: true,
+      },
+      {
+        source: "/about-us",
+        destination: "/story",
+        permanent: true,
+      },
+      {
+        source: "/our-story",
+        destination: "/story",
+        permanent: true,
+      },
+      {
+        source: "/directions",
+        destination: "/visit",
+        permanent: true,
+      },
+      {
+        source: "/hours",
+        destination: "/visit",
+        permanent: true,
+      },
+      {
+        source: "/flavors.html",
+        destination: "/flavors",
+        permanent: true,
+      },
+      {
+        source: "/ice-cream",
+        destination: "/flavors",
+        permanent: true,
+      },
+      {
+        source: "/cakes.html",
+        destination: "/cakes",
+        permanent: true,
+      },
+    ];
+  },
   async headers() {
     return [
       {

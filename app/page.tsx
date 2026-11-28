@@ -1,5 +1,6 @@
 import Link from "next/link";
 import StatusBadge from "@/components/StatusBadge";
+import HeroHoursCard from "@/components/HeroHoursCard";
 import { BUSINESS_INFO } from "@/lib/business-info";
 import {
   IceCream,
@@ -45,6 +46,9 @@ export default function HomePage() {
                 <span className="inline-flex items-center gap-1 text-xs font-semibold text-farmhouse-slate/85 bg-farmhouse-cream-paper px-3 py-1 rounded-full border border-farmhouse-cream-border">
                   <MapPin className="w-3.5 h-3.5 text-farmhouse-wood-warm" />
                   Route 611 • Mount Bethel, PA
+                </span>
+                <span className="hidden sm:inline-flex items-center gap-1 text-xs font-bold text-farmhouse-berry bg-farmhouse-berry/10 px-3 py-1 rounded-full border border-farmhouse-berry/20">
+                  EST. 1990 • Serving Sundaes &amp; Smiles!
                 </span>
               </div>
 
@@ -142,14 +146,7 @@ export default function HomePage() {
 
                 {/* Instant Mobile Decider Strip */}
                 <div className="mt-3 grid grid-cols-2 gap-2 text-xs">
-                  <div className="p-2.5 bg-white/80 rounded-xl border border-farmhouse-cream-border">
-                    <span className="text-farmhouse-slate/60 block text-[10px] uppercase font-bold tracking-wider">
-                      Today&apos;s Hours
-                    </span>
-                    <span className="font-bold text-farmhouse-slate-dark text-xs sm:text-sm">
-                      12:00 PM – 9:00 PM
-                    </span>
-                  </div>
+                  <HeroHoursCard />
                   <div className="p-2.5 bg-white/80 rounded-xl border border-farmhouse-cream-border">
                     <span className="text-farmhouse-slate/60 block text-[10px] uppercase font-bold tracking-wider">
                       Pull-In Parking
