@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import StatusBadge from "@/components/StatusBadge";
 import HeroHoursCard from "@/components/HeroHoursCard";
@@ -11,17 +12,11 @@ import {
   Phone,
   ArrowRight,
   Sparkles,
-  Waves,
-  Mountain,
-  Car,
-  Landmark,
   CheckCircle2,
   Clock,
   MapPin,
   Star,
-  Users,
-  ShieldCheck,
-  Calendar,
+  Compass,
 } from "lucide-react";
 
 export default function HomePage() {
@@ -40,16 +35,30 @@ export default function HomePage() {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
             {/* Left Content Column */}
             <div className="lg:col-span-7 space-y-5 sm:space-y-6">
-              {/* Context Pill & Live Store Status */}
-              <div className="flex flex-wrap items-center gap-2">
-                <StatusBadge showHours={true} />
-                <span className="inline-flex items-center gap-1 text-xs font-semibold text-farmhouse-slate/85 bg-farmhouse-cream-paper px-3 py-1 rounded-full border border-farmhouse-cream-border">
-                  <MapPin className="w-3.5 h-3.5 text-farmhouse-wood-warm" />
-                  Route 611 • Mount Bethel, PA
-                </span>
-                <span className="hidden sm:inline-flex items-center gap-1 text-xs font-bold text-farmhouse-berry bg-farmhouse-berry/10 px-3 py-1 rounded-full border border-farmhouse-berry/20">
-                  EST. 1990 • Serving Sundaes &amp; Smiles!
-                </span>
+              {/* Circular Logo, Store Status & Context Header */}
+              <div className="flex items-center gap-3.5 sm:gap-4">
+                <Link href="/" className="flex-shrink-0 group">
+                  <Image
+                    src="/kellys-logo-circle.png"
+                    alt="Kelly's Ice Cream logo - EST. 1990"
+                    width={80}
+                    height={80}
+                    priority
+                    className="w-16 h-16 sm:w-20 sm:h-20 rounded-full shadow-md border-2 border-farmhouse-cream-border bg-white group-hover:scale-105 transition-transform"
+                  />
+                </Link>
+                <div className="space-y-1.5">
+                  <div className="flex flex-wrap items-center gap-2">
+                    <StatusBadge showHours={true} />
+                    <span className="inline-flex items-center gap-1 text-xs font-semibold text-farmhouse-slate/85 bg-farmhouse-cream-paper px-3 py-1 rounded-full border border-farmhouse-cream-border">
+                      <MapPin className="w-3.5 h-3.5 text-farmhouse-wood-warm" />
+                      Route 611 • Mount Bethel, PA
+                    </span>
+                  </div>
+                  <span className="inline-flex items-center gap-1 text-xs font-bold text-farmhouse-berry bg-farmhouse-berry/10 px-2.5 py-0.5 rounded-full border border-farmhouse-berry/20">
+                    EST. 1990 • Serving Sundaes &amp; Smiles!
+                  </span>
+                </div>
               </div>
 
               {/* Exact Strategic Headlines */}
@@ -395,124 +404,35 @@ export default function HomePage() {
       </section>
 
       {/* =========================================================================
-          4. EXPLORE / REGIONAL TOURISM INTEGRATION CARDS
-          River, Trail, Scenic Drive, and Slate Belt Itineraries
+          4. REGIONAL CALLOUT (Route 611, Slate Belt & River Gateway)
+          Clean editorial narrative celebrating Kelly's roots & direct CTA to /explore
          ========================================================================= */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8 sm:mb-12 pb-4 border-b border-farmhouse-cream-border">
-          <div>
-            <span className="text-xs font-bold tracking-widest uppercase text-farmhouse-wood-warm block mb-1">
-              Gateway to Adventure
+        <div className="bg-farmhouse-cream-paper rounded-3xl border border-farmhouse-cream-border p-8 sm:p-12 relative overflow-hidden shadow-sm">
+          {/* Subtle wood-toned accent glow */}
+          <div className="absolute top-0 right-0 -mr-20 -mt-20 w-72 h-72 rounded-full bg-farmhouse-wood/10 blur-3xl pointer-events-none" />
+
+          <div className="max-w-3xl space-y-5 relative">
+            <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-widest text-farmhouse-wood-warm">
+              <Compass className="w-3.5 h-3.5" />
+              <span>Route 611 • Slate Belt &amp; River Gateway</span>
             </span>
-            <h2 className="font-serif text-3xl sm:text-4xl font-bold text-farmhouse-slate-dark">
-              Make Kelly&apos;s part of the day.
+
+            <h2 className="font-serif text-2xl sm:text-4xl font-bold text-farmhouse-slate-dark leading-tight">
+              A beloved roadside landmark for neighbors and adventurers alike.
             </h2>
-            <p className="text-sm text-farmhouse-slate/75 mt-1 max-w-xl">
-              Turn your outdoor recreation or country excursion into an unforgettable day with Kelly&apos;s as the meal and treat stop.
+
+            <p className="text-sm sm:text-base text-farmhouse-slate/85 leading-relaxed font-normal">
+              Located right along South Delaware Drive, Kelly&apos;s has proudly served Mount Bethel, the historic Slate Belt, and generations of travelers since 1990. Whether you&apos;re wrapping up a sunny float on the Delaware River, returning south from hiking Mount Minsi and the Delaware Water Gap, or taking a scenic drive through Pennsylvania countryside, our windows are open with generous homemade scoops, made-to-order grill classics, and shaded picnic tables on the lawn.
             </p>
-          </div>
-          <Link
-            href="/explore"
-            className="inline-flex items-center gap-1.5 text-sm font-semibold text-farmhouse-river hover:underline"
-          >
-            <span>View all regional itineraries</span>
-            <ArrowRight className="w-4 h-4" />
-          </Link>
-        </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-          {/* 1. River Day */}
-          <div className="bg-farmhouse-cream-paper p-6 rounded-2xl border border-farmhouse-cream-border flex flex-col justify-between hover:border-farmhouse-river/50 hover:shadow-card transition-all">
-            <div className="space-y-3">
-              <div className="w-11 h-11 rounded-xl bg-farmhouse-river/10 text-farmhouse-river flex items-center justify-center">
-                <Waves className="w-5 h-5" />
-              </div>
-              <h3 className="font-serif text-xl font-bold text-farmhouse-slate-dark">
-                River Day + Cool-Down
-              </h3>
-              <span className="text-[11px] font-bold uppercase tracking-wider text-farmhouse-river block">
-                Delaware River Paddlers
-              </span>
-              <p className="text-xs text-farmhouse-slate/75 leading-relaxed">
-                For kayakers, tubers, and anglers on the Middle Delaware Scenic River. Fuel up with hot burgers and end the float with a frosty double scoop.
-              </p>
-            </div>
-            <div className="pt-4 mt-4 border-t border-farmhouse-cream-border/70 flex items-center justify-between text-xs">
-              <span className="font-medium text-farmhouse-slate/60">Minutes from river access</span>
-              <Link href="/explore#river" className="font-semibold text-farmhouse-river hover:underline">
-                View Plan →
-              </Link>
-            </div>
-          </div>
-
-          {/* 2. Trail Day */}
-          <div className="bg-farmhouse-cream-paper p-6 rounded-2xl border border-farmhouse-cream-border flex flex-col justify-between hover:border-farmhouse-wood/50 hover:shadow-card transition-all">
-            <div className="space-y-3">
-              <div className="w-11 h-11 rounded-xl bg-farmhouse-wood/20 text-farmhouse-wood-dark flex items-center justify-center">
-                <Mountain className="w-5 h-5" />
-              </div>
-              <h3 className="font-serif text-xl font-bold text-farmhouse-slate-dark">
-                Trail Day + Reward Scoop
-              </h3>
-              <span className="text-[11px] font-bold uppercase tracking-wider text-farmhouse-wood-dark block">
-                Mount Minsi & AT Hikers
-              </span>
-              <p className="text-xs text-farmhouse-slate/75 leading-relaxed">
-                Conquering the Appalachian Trail or Delaware Water Gap overlooks? Make Kelly&apos;s your celebratory post-hike stop just 10 minutes south of the Gap.
-              </p>
-            </div>
-            <div className="pt-4 mt-4 border-t border-farmhouse-cream-border/70 flex items-center justify-between text-xs">
-              <span className="font-medium text-farmhouse-slate/60">Delaware Water Gap</span>
-              <Link href="/explore#trail" className="font-semibold text-farmhouse-wood-dark hover:underline">
-                View Plan →
-              </Link>
-            </div>
-          </div>
-
-          {/* 3. Scenic Route 611 Drive */}
-          <div className="bg-farmhouse-cream-paper p-6 rounded-2xl border border-farmhouse-cream-border flex flex-col justify-between hover:border-farmhouse-rust/50 hover:shadow-card transition-all">
-            <div className="space-y-3">
-              <div className="w-11 h-11 rounded-xl bg-farmhouse-rust/10 text-farmhouse-rust flex items-center justify-center">
-                <Car className="w-5 h-5" />
-              </div>
-              <h3 className="font-serif text-xl font-bold text-farmhouse-slate-dark">
-                Scenic Route 611 Drive
-              </h3>
-              <span className="text-[11px] font-bold uppercase tracking-wider text-farmhouse-rust block">
-                Foliage & River Overlooks
-              </span>
-              <p className="text-xs text-farmhouse-slate/75 leading-relaxed">
-                Cruising the Delaware River Valley Scenic Byway for autumn colors and rural countryside? Kelly&apos;s is the beloved roadside landmark on your loop.
-              </p>
-            </div>
-            <div className="pt-4 mt-4 border-t border-farmhouse-cream-border/70 flex items-center justify-between text-xs">
-              <span className="font-medium text-farmhouse-slate/60">Delaware River Byway</span>
-              <Link href="/explore#drive" className="font-semibold text-farmhouse-rust hover:underline">
-                View Plan →
-              </Link>
-            </div>
-          </div>
-
-          {/* 4. Slate Belt History & Local Flavor */}
-          <div className="bg-farmhouse-cream-paper p-6 rounded-2xl border border-farmhouse-cream-border flex flex-col justify-between hover:border-farmhouse-slate/50 hover:shadow-card transition-all">
-            <div className="space-y-3">
-              <div className="w-11 h-11 rounded-xl bg-farmhouse-slate/10 text-farmhouse-slate-dark flex items-center justify-center">
-                <Landmark className="w-5 h-5" />
-              </div>
-              <h3 className="font-serif text-xl font-bold text-farmhouse-slate-dark">
-                Slate Belt History & Stops
-              </h3>
-              <span className="text-[11px] font-bold uppercase tracking-wider text-farmhouse-slate-dark block">
-                Heritage Day-Trippers
-              </span>
-              <p className="text-xs text-farmhouse-slate/75 leading-relaxed">
-                Connecting Bangor, Portland, and Mount Bethel slate heritage to an authentic meal or dessert stop cherished by generations of local families.
-              </p>
-            </div>
-            <div className="pt-4 mt-4 border-t border-farmhouse-cream-border/70 flex items-center justify-between text-xs">
-              <span className="font-medium text-farmhouse-slate/60">Historic Slate Belt</span>
-              <Link href="/explore#slate" className="font-semibold text-farmhouse-slate-dark hover:underline">
-                View Plan →
+            <div className="pt-2">
+              <Link
+                href="/explore"
+                className="inline-flex items-center gap-2.5 px-6 py-3.5 rounded-2xl bg-farmhouse-river text-farmhouse-cream font-semibold text-sm hover:bg-farmhouse-river-hover active:scale-[0.98] transition-all shadow-md group"
+              >
+                <span>Explore the Area &amp; Plan Your Day</span>
+                <ArrowRight className="w-4 h-4 text-farmhouse-wood-light group-hover:translate-x-1 transition-transform" />
               </Link>
             </div>
           </div>
