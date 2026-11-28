@@ -98,14 +98,16 @@ export default function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
-  // LocalBusiness / Ice Cream Shop JSON-LD structured schema
+  // LocalBusiness / Restaurant / Ice Cream Shop JSON-LD structured schema
   const jsonLd = {
     "@context": "https://schema.org",
-    "@type": "IceCreamShop",
+    "@type": ["Restaurant", "IceCreamShop"],
     name: BUSINESS_INFO.name,
     legalName: BUSINESS_INFO.legalName,
+    description:
+      "Handcrafted homemade ice cream made on-site with 50+ hard flavors, full lunch and dinner grill, and custom ice cream cakes on Route 611 in Mount Bethel, PA.",
     image: "https://kellysicecream.com/og-image.jpg",
-    logo: "https://kellysicecream.com/kellys-logo.png",
+    logo: "https://kellysicecream.com/kellys-logo-circle.png",
     telephone: BUSINESS_INFO.phone,
     email: BUSINESS_INFO.email,
     url: "https://kellysicecream.com",
@@ -123,14 +125,55 @@ export default function RootLayout({
       longitude: BUSINESS_INFO.geo.longitude,
     },
     openingHoursSpecification: [
+      // Summer (June 1 - August 31): Open Every Day 11:00 AM - 9:00 PM
       {
         "@type": "OpeningHoursSpecification",
+        validFrom: "2026-06-01",
+        validThrough: "2026-08-31",
+        dayOfWeek: [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday",
+        ],
+        opens: "11:00",
+        closes: "21:00",
+      },
+      // Spring (April 1 - May 31): Wed-Fri 4:00 PM - 9:00 PM
+      {
+        "@type": "OpeningHoursSpecification",
+        validFrom: "2026-04-01",
+        validThrough: "2026-05-31",
         dayOfWeek: ["Wednesday", "Thursday", "Friday"],
         opens: "16:00",
         closes: "21:00",
       },
+      // Spring (April 1 - May 31): Sat-Sun 11:00 AM - 9:00 PM
       {
         "@type": "OpeningHoursSpecification",
+        validFrom: "2026-04-01",
+        validThrough: "2026-05-31",
+        dayOfWeek: ["Saturday", "Sunday"],
+        opens: "11:00",
+        closes: "21:00",
+      },
+      // Fall (September 1 - October 31): Wed-Fri 4:00 PM - 9:00 PM
+      {
+        "@type": "OpeningHoursSpecification",
+        validFrom: "2026-09-01",
+        validThrough: "2026-10-31",
+        dayOfWeek: ["Wednesday", "Thursday", "Friday"],
+        opens: "16:00",
+        closes: "21:00",
+      },
+      // Fall (September 1 - October 31): Sat-Sun 11:00 AM - 9:00 PM
+      {
+        "@type": "OpeningHoursSpecification",
+        validFrom: "2026-09-01",
+        validThrough: "2026-10-31",
         dayOfWeek: ["Saturday", "Sunday"],
         opens: "11:00",
         closes: "21:00",
@@ -140,8 +183,32 @@ export default function RootLayout({
       BUSINESS_INFO.socials.facebook,
       BUSINESS_INFO.socials.instagram,
     ],
-    servesCuisine: ["Ice Cream", "American", "Burgers", "Desserts"],
+    servesCuisine: ["Ice Cream", "American", "Burgers", "Desserts", "Sundaes"],
     priceRange: "$$",
+    paymentAccepted: "Cash, Credit Card",
+    acceptsReservations: false,
+    amenityFeature: [
+      {
+        "@type": "LocationFeatureSpecification",
+        name: "Outdoor Seating",
+        value: true,
+      },
+      {
+        "@type": "LocationFeatureSpecification",
+        name: "Parking Available",
+        value: true,
+      },
+      {
+        "@type": "LocationFeatureSpecification",
+        name: "Wheelchair Accessible",
+        value: true,
+      },
+      {
+        "@type": "LocationFeatureSpecification",
+        name: "Dog Friendly Lawn",
+        value: true,
+      },
+    ],
     hasMenu: "https://kellysicecream.com/menu",
   };
 
