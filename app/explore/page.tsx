@@ -159,11 +159,11 @@ const ITINERARIES: Itinerary[] = [
     suggestedSchedule: [
       { time: "11:00 AM", step: "Begin drive cruising north from Easton along Route 611" },
       { time: "12:15 PM", step: "Pause at river overlooks for photos and scenic panoramas" },
-      { time: "1:00 PM", step: "Arrive at Kelly's in Mount Bethel for fresh grill lunch & cones" },
+      { time: "1:00 PM", step: "Arrive at Kelly's in Mt. Bethel for fresh grill lunch & cones" },
       { time: "2:30 PM", step: "Continue scenic loop through Portland and the Delaware Gap" },
     ],
     kellysStop:
-      "The quintessential American roadside stop on South Delaware Drive, complete with easy pull-in parking for classic cars, cruisers, and tour groups.",
+      "The quintessential American roadside stop on North Delaware Drive, complete with easy pull-in parking for classic cars, cruisers, and tour groups.",
     recommendedOrder:
       "Freshly grilled cheeseburger, golden crinkle-cut fries, and a homemade waffle cone dipped in Butter Pecan or Peanut Butter Swirl.",
     parkingAndGearNote:
@@ -197,7 +197,7 @@ const ITINERARIES: Itinerary[] = [
     suggestedSchedule: [
       { time: "10:00 AM", step: "Stroll historic downtown Bangor & visit antique shops" },
       { time: "12:00 PM", step: "Walk the historic Portland pedestrian bridge overlooking the river" },
-      { time: "1:15 PM", step: "Gather at Kelly's in Mount Bethel for local tradition scoops & lunch" },
+      { time: "1:15 PM", step: "Gather at Kelly's in Mt. Bethel for local tradition scoops & lunch" },
       { time: "2:45 PM", step: "Pick up hand-packed ice cream pints for the ride home" },
     ],
     kellysStop:
@@ -247,7 +247,7 @@ export default function ExplorePage() {
               <span>Route 611 Regional Guide</span>
             </span>
             <span className="text-xs text-farmhouse-slate/70">
-              Mount Bethel, PA • Delaware River Corridor
+              Mt. Bethel, PA • Delaware River Corridor
             </span>
           </div>
 
@@ -274,7 +274,7 @@ export default function ExplorePage() {
             </div>
             <div>
               <span className="text-xs font-bold text-farmhouse-slate-dark block">Kelly&apos;s Ice Cream</span>
-              <span className="text-[11px] text-farmhouse-river font-semibold">Route 611 • Mount Bethel, PA</span>
+              <span className="text-[11px] text-farmhouse-river font-semibold">Route 611 • Mt. Bethel, PA</span>
             </div>
           </div>
           <p className="text-[11px] text-farmhouse-slate/75 leading-relaxed">
@@ -616,7 +616,7 @@ export default function ExplorePage() {
               Arrival &amp; Parking Tip
             </strong>
             <p className="text-farmhouse-cream-paper/90">
-              Pull right into our South Delaware Drive lot. Step-free window ordering and shaded outdoor picnic seating are ready for your crew.
+              Pull right into our North Delaware Drive lot. Step-free window ordering and shaded outdoor picnic seating are ready for your crew.
             </p>
           </div>
         </div>
@@ -630,7 +630,7 @@ export default function ExplorePage() {
           Ready to Make Kelly&apos;s Part of Your Route?
         </h3>
         <p className="text-xs sm:text-sm text-farmhouse-slate/75 max-w-xl mx-auto">
-          We&apos;re open seasonally on South Delaware Drive (Route 611) in Mount Bethel, PA. Check our live hours and launch your GPS directions now.
+          We&apos;re open seasonally on North Delaware Drive (Route 611) in Mt. Bethel, PA. Check our live hours and launch your GPS directions now.
         </p>
         <div className="pt-2 flex flex-wrap items-center justify-center gap-3">
           <Link

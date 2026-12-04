@@ -5,7 +5,7 @@ import { BUSINESS_INFO } from "@/lib/business-info";
 export const metadata: Metadata = {
   title: "50+ Hard Ice Cream Flavors | Flavor Browser & Featured Scoops",
   description:
-    "Explore over 50 homemade hard ice cream flavors churned on-site at Kelly's Ice Cream in Mount Bethel, PA. Filter by chocolate, fruit, nut, coffee, classics, and dietary options.",
+    "Explore over 50 homemade hard ice cream flavors churned on-site at Kelly's Ice Cream in Mt. Bethel, PA. Filter by chocolate, fruit, nut, coffee, classics, and dietary options.",
 };
 
 export default function FlavorsPage() {
@@ -15,7 +15,7 @@ export default function FlavorsPage() {
       <div className="border-b border-farmhouse-cream-border pb-6 flex flex-col md:flex-row md:items-end justify-between gap-4">
         <div>
           <span className="text-xs font-bold tracking-widest uppercase text-farmhouse-river block mb-1">
-            Made In Small Batches In Mount Bethel
+            Made In Small Batches In Mt. Bethel
           </span>
           <h1 className="font-serif text-3xl sm:text-5xl font-bold text-farmhouse-slate-dark tracking-tight">
             50+ Homemade Flavors

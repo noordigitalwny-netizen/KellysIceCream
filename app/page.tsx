@@ -52,7 +52,7 @@ export default function HomePage() {
                     <StatusBadge showHours={true} />
                     <span className="inline-flex items-center gap-1 text-xs font-semibold text-farmhouse-slate/85 bg-farmhouse-cream-paper px-3 py-1 rounded-full border border-farmhouse-cream-border">
                       <MapPin className="w-3.5 h-3.5 text-farmhouse-wood-warm" />
-                      Route 611 • Mount Bethel, PA
+                      Route 611 • Mt. Bethel, PA
                     </span>
                   </div>
                   <span className="inline-flex items-center gap-1 text-xs font-bold text-farmhouse-berry bg-farmhouse-berry/10 px-2.5 py-0.5 rounded-full border border-farmhouse-berry/20">
@@ -67,7 +67,7 @@ export default function HomePage() {
                   Homemade ice cream for the road, the river, and home.
                 </h1>
                 <p className="font-sans text-base sm:text-xl font-medium text-farmhouse-river leading-snug">
-                  50+ hard flavors made on-site • Mount Bethel, PA
+                  50+ hard flavors made on-site • Mt. Bethel, PA
                 </p>
                 <p className="text-sm sm:text-base text-farmhouse-slate/80 leading-relaxed max-w-2xl font-normal">
                   The friendly Route 611 gathering place where rich ice cream is made in small batches on-site. The satisfying food and treat stop for local families, river trips, scenic drives, and Slate Belt adventures.
@@ -139,7 +139,7 @@ export default function HomePage() {
                   {/* Overlaid proof badge */}
                   <div className="absolute top-3 left-3 bg-farmhouse-river/90 backdrop-blur-sm text-farmhouse-cream px-3 py-1 rounded-full text-[11px] font-semibold tracking-wide flex items-center gap-1.5 shadow-sm">
                     <Sparkles className="w-3 h-3 text-farmhouse-wood-light" />
-                    <span>Made Fresh In Mount Bethel</span>
+                    <span>Made Fresh In Mt. Bethel</span>
                   </div>
 
                   {/* Bottom caption with outdoor seating & parlor context */}
@@ -423,7 +423,7 @@ export default function HomePage() {
             </h2>
 
             <p className="text-sm sm:text-base text-farmhouse-slate/85 leading-relaxed font-normal">
-              Located right along South Delaware Drive, Kelly&apos;s has proudly served Mount Bethel, the historic Slate Belt, and generations of travelers since 1990. Whether you&apos;re wrapping up a sunny float on the Delaware River, returning south from hiking Mount Minsi and the Delaware Water Gap, or taking a scenic drive through Pennsylvania countryside, our windows are open with generous homemade scoops, made-to-order grill classics, and shaded picnic tables on the lawn.
+              Located right along North Delaware Drive, Kelly&apos;s has proudly served Mt. Bethel, the historic Slate Belt, and generations of travelers since 1990. Whether you&apos;re wrapping up a sunny float on the Delaware River, returning south from hiking Mount Minsi and the Delaware Water Gap, or taking a scenic drive through Pennsylvania countryside, our windows are open with generous homemade scoops, made-to-order grill classics, and shaded picnic tables on the lawn.
             </p>
 
             <div className="pt-2">
@@ -692,13 +692,13 @@ export default function HomePage() {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8 items-center">
             <div className="md:col-span-2 space-y-3">
               <span className="text-xs font-bold tracking-widest uppercase text-farmhouse-river">
-                Visit Us in Mount Bethel
+                Visit Us in Mt. Bethel
               </span>
               <h2 className="font-serif text-2xl sm:text-3xl font-bold text-farmhouse-slate-dark">
                 Convenient pull-in parking & outdoor seating.
               </h2>
               <p className="text-sm text-farmhouse-slate/80 leading-relaxed">
-                Located right on South Delaware Drive (Route 611) with ample pull-in parking for cars, trailers, and outdoor recreation gear. Shaded picnic bench tables on the lawn.
+                Located right on North Delaware Drive (Route 611) with ample pull-in parking for cars, trailers, and outdoor recreation gear. Shaded picnic bench tables on the lawn.
               </p>
             </div>
 

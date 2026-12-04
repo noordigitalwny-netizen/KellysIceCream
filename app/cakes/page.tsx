@@ -6,7 +6,7 @@ import { Cake, Phone, Clock, ShieldCheck, Heart } from "lucide-react";
 export const metadata: Metadata = {
   title: "Homemade Ice Cream Cakes | Custom Orders & Sizing Guide",
   description:
-    "Order custom homemade ice cream cakes from Kelly's Ice Cream in Mount Bethel, PA. 8-inch, 10-inch, and half-sheet sizes with signature chocolate fudge cookie-crunch centers.",
+    "Order custom homemade ice cream cakes from Kelly's Ice Cream in Mt. Bethel, PA. 8-inch, 10-inch, and half-sheet sizes with signature chocolate fudge cookie-crunch centers.",
 };
 
 export default function CakesPage() {
@@ -16,7 +16,7 @@ export default function CakesPage() {
       <div className="border-b border-farmhouse-cream-border pb-6 flex flex-col md:flex-row md:items-end justify-between gap-4">
         <div>
           <span className="text-xs font-bold tracking-widest uppercase text-farmhouse-wood-warm block mb-1">
-            Made On-Site in Mount Bethel
+            Made On-Site in Mt. Bethel
           </span>
           <h1 className="font-serif text-3xl sm:text-5xl font-bold text-farmhouse-slate-dark tracking-tight">
             Celebrate with a Kelly&apos;s Cake

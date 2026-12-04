@@ -5,9 +5,9 @@ import { BUSINESS_INFO } from "@/lib/business-info";
 import { Sparkles, Heart, CheckCircle2, ArrowRight, MapPin, Phone } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Our Story | Handcrafted Ice Cream in Mount Bethel, PA",
+  title: "Our Story | Handcrafted Ice Cream in Mt. Bethel, PA",
   description:
-    "Learn the story of Kelly's Ice Cream in Mount Bethel, PA. Est. 1990. Serving sundaes and smiles along Route 611 for generations of families and Delaware River visitors.",
+    "Learn the story of Kelly's Ice Cream in Mt. Bethel, PA. Est. 1990. Serving sundaes and smiles along Route 611 for generations of families and Delaware River visitors.",
 };
 
 export default function StoryPage() {
@@ -18,7 +18,7 @@ export default function StoryPage() {
         <div className="relative w-28 h-28 sm:w-32 sm:h-32 rounded-full overflow-hidden border-4 border-farmhouse-wood/40 bg-white flex-shrink-0 shadow-lg">
           <Image
             src="/kellys-logo.png"
-            alt="Kelly's Ice Cream Logo - Est. 1990 Mount Bethel PA"
+            alt="Kelly's Ice Cream Logo - Est. 1990 Mt. Bethel PA"
             fill
             sizes="128px"
             className="object-cover"
@@ -28,7 +28,7 @@ export default function StoryPage() {
 
         <div className="space-y-1.5">
           <span className="text-xs font-bold tracking-widest uppercase text-farmhouse-wood-warm block">
-            EST. 1990 • MOUNT BETHEL, PA
+            EST. 1990 • MT. BETHEL, PA
           </span>
           <h1 className="font-serif text-3xl sm:text-5xl font-bold text-farmhouse-slate-dark tracking-tight">
             Homemade here. Worth the stop.

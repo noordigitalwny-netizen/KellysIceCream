@@ -76,7 +76,7 @@ async function generateAssets() {
         Kelly's Ice Cream
       </text>
       <text x="580" y="240" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#888958" letter-spacing="3">
-        EST. 1990 • MOUNT BETHEL, PA
+        EST. 1990 • MT. BETHEL, PA
       </text>
       <text x="580" y="305" font-family="Georgia, serif" font-size="28" font-style="italic" fill="#2F5748">
         "Homemade here. Worth the stop."
@@ -91,7 +91,7 @@ async function generateAssets() {
       <!-- Badge Pill -->
       <rect x="580" y="460" width="310" height="46" rx="23" fill="#2F5748"/>
       <text x="735" y="489" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#FAF7F0" text-anchor="middle" letter-spacing="1.5">
-        ROUTE 611 • MT BETHEL, PA
+        ROUTE 611 • MT. BETHEL, PA
       </text>
     </svg>
   `;

@@ -6,7 +6,7 @@ import { UtensilsCrossed, Clock, MapPin } from "lucide-react";
 export const metadata: Metadata = {
   title: "Structured Live Menu & Pricing | Food, Scoops & Sundaes",
   description:
-    "Authoritative live menu for Kelly's Ice Cream in Mount Bethel, PA. 50+ homemade hard flavors, soft serve, burgers, sandwiches, sundaes, shakes, and take-home packs.",
+    "Authoritative live menu for Kelly's Ice Cream in Mt. Bethel, PA. 50+ homemade hard flavors, soft serve, burgers, sandwiches, sundaes, shakes, and take-home packs.",
 };
 
 export default function MenuPage() {

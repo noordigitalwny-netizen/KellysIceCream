@@ -16,17 +16,17 @@ export const BUSINESS_INFO = {
   descriptor:
     "Part ice cream destination, part family gathering place, and part gateway to the Delaware River, Water Gap, and Slate Belt.",
   address: {
-    street: "3416 S Delaware Dr",
+    street: "4325 North Delaware Drive",
     corridor: "Route 611",
-    city: "Mount Bethel",
+    city: "Mt. Bethel",
     state: "PA",
     zip: "18343",
-    full: "3416 S Delaware Dr, Mount Bethel, PA 18343",
+    full: "4325 North Delaware Drive, Mt. Bethel, PA 18343",
     neighborhood: "Delaware River Valley / Slate Belt",
   },
   geo: {
-    latitude: 40.9087,
-    longitude: -75.1278,
+    latitude: 40.9255,
+    longitude: -75.122,
   },
   // Official phone matching the circular parlor logo badge
   phone: "570-897-7681",
@@ -35,11 +35,11 @@ export const BUSINESS_INFO = {
   alternatePhone: "(570) 243-1673",
   email: "hello@kellysicecream.com",
   directionsUrl:
-    "https://maps.google.com/?q=3416+S+Delaware+Dr,+Mount+Bethel,+PA+18343",
+    "https://maps.google.com/?q=4325+North+Delaware+Drive,+Mt.+Bethel,+PA+18343",
   appleMapsUrl:
-    "https://maps.apple.com/?q=Kelly's+Ice+Cream&address=3416+S+Delaware+Dr,+Mount+Bethel,+PA+18343",
+    "https://maps.apple.com/?q=Kelly's+Ice+Cream&address=4325+North+Delaware+Drive,+Mt.+Bethel,+PA+18343",
   wazeUrl:
-    "https://waze.com/ul?q=3416+S+Delaware+Dr,+Mount+Bethel,+PA+18343",
+    "https://waze.com/ul?q=4325+North+Delaware+Drive,+Mt.+Bethel,+PA+18343",
   socials: {
     facebook: "https://facebook.com/kellysicecreampa",
     instagram: "https://instagram.com/kellysicecreampa",

@@ -25,7 +25,7 @@ import {
 export const metadata: Metadata = {
   title: "Plan Your Visit | Hours, Location & Directions | Kelly's Ice Cream",
   description:
-    "Visit Kelly's Ice Cream on Route 611 in Mount Bethel, PA. View complete seasonal hours (Spring, Summer, Fall), one-tap GPS directions, parking for trailers/gear, outdoor picnic seating, and pup-friendly policies.",
+    "Visit Kelly's Ice Cream at 4325 North Delaware Drive (Route 611) in Mt. Bethel, PA 18343. View complete seasonal hours (Spring, Summer, Fall), one-tap GPS directions, parking for trailers/gear, outdoor picnic seating, and pup-friendly policies.",
 };
 
 export default function VisitPage() {
@@ -186,7 +186,7 @@ export default function VisitPage() {
                 Plan Your Visit
               </h1>
               <p className="text-sm sm:text-base text-farmhouse-slate/80 mt-1 max-w-2xl leading-relaxed">
-                Located on scenic Route 611 in Mount Bethel, PA. Everything you need for an easy roadside stop — seasonal hours schedule, GPS directions, parking, and amenities.
+                Located at 4325 North Delaware Drive (Route 611) in Mt. Bethel, PA. Everything you need for an easy roadside stop — seasonal hours schedule, GPS directions, parking, and amenities.
               </p>
             </div>
           </div>
@@ -575,7 +575,7 @@ export default function VisitPage() {
                 Pull-In Parking Lot
               </h3>
               <p className="text-xs text-farmhouse-slate/80 leading-relaxed">
-                Spacious surface parking lot located directly off South Delaware Drive (PA-611). Easily accommodates standard passenger vehicles, SUVs, kayak roof racks, boat trailers, and touring motorcycles.
+                Spacious surface parking lot located directly off North Delaware Drive (Route 611). Easily accommodates standard passenger vehicles, SUVs, kayak roof racks, boat trailers, and touring motorcycles.
               </p>
             </div>
 

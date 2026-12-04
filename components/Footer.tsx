@@ -39,7 +39,7 @@ export default function Footer() {
                   Kelly&apos;s
                 </span>
                 <p className="text-[11px] tracking-wider uppercase font-bold text-farmhouse-wood-light">
-                  EST. 1990 • MT BETHEL, PA
+                  EST. 1990 • MT. BETHEL, PA
                 </p>
                 <p className="text-xs text-farmhouse-berry font-semibold italic mt-0.5">
                   Serving sundaes and smiles!

@@ -3,7 +3,7 @@ import { BUSINESS_INFO } from "@/lib/business-info";
 
 export const metadata: Metadata = {
   title: "Privacy Policy",
-  description: "Privacy policy for Kelly's Ice Cream in Mount Bethel, PA.",
+  description: "Privacy policy for Kelly's Ice Cream in Mt. Bethel, PA.",
 };
 
 export default function PrivacyPage() {

@@ -19,7 +19,7 @@ export default function Header() {
           <div className="flex items-center gap-4">
             <span className="flex items-center gap-1.5">
               <MapPin className="w-3.5 h-3.5 text-farmhouse-wood-light" />
-              <span>Route 611 • Mount Bethel, PA</span>
+              <span>Route 611 • Mt. Bethel, PA</span>
             </span>
             <span className="text-farmhouse-river-light">•</span>
             <span className="text-farmhouse-cream-paper/85">
@@ -61,7 +61,7 @@ export default function Header() {
               <div className="relative w-12 h-12 sm:w-16 sm:h-16 rounded-full overflow-hidden shadow-sm border-2 border-farmhouse-sage/40 flex-shrink-0 bg-white group-hover:scale-105 transition-transform duration-300">
                 <Image
                   src="/kellys-logo.png"
-                  alt="Kelly's Ice Cream Logo - Est. 1990 Mount Bethel, PA"
+                  alt="Kelly's Ice Cream Logo - Est. 1990 Mt. Bethel, PA"
                   fill
                   sizes="(max-width: 640px) 48px, 64px"
                   className="object-cover"
@@ -75,7 +75,7 @@ export default function Header() {
                   Kelly&apos;s
                 </span>
                 <span className="text-[10px] sm:text-[11px] tracking-wider uppercase font-bold text-farmhouse-slate/75 mt-0.5">
-                  Ice Cream • Mt Bethel, PA
+                  Ice Cream • Mt. Bethel, PA
                 </span>
                 <span className="hidden sm:block text-[10px] text-farmhouse-berry font-semibold italic">
                   Serving sundaes and smiles!

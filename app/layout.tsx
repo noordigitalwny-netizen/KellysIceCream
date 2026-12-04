@@ -27,20 +27,20 @@ export const viewport: Viewport = {
 
 export const metadata: Metadata = {
   title: {
-    default: "Kelly's Ice Cream | Mount Bethel, PA | Homemade Hard Ice Cream & Food",
-    template: "%s | Kelly's Ice Cream Mount Bethel",
+    default: "Kelly's Ice Cream | Mt. Bethel, PA | Homemade Hard Ice Cream & Food",
+    template: "%s | Kelly's Ice Cream Mt. Bethel",
   },
   description:
-    "Homemade here. Worth the stop. Est. 1990. Serving sundaes and smiles on Route 611 in Mount Bethel, PA. 50+ hard ice cream flavors made on-site, plus fresh grill favorites and cakes.",
+    "Homemade here. Worth the stop. Est. 1990. Serving sundaes and smiles on Route 611 in Mt. Bethel, PA. 50+ hard ice cream flavors made on-site, plus fresh grill favorites and cakes.",
   keywords: [
     "Kelly's Ice Cream",
-    "Mount Bethel ice cream",
+    "Mt. Bethel ice cream",
     "Delaware Water Gap ice cream",
     "Route 611 food",
     "homemade ice cream PA",
     "Slate Belt ice cream",
     "Portland PA ice cream",
-    "ice cream cakes Mount Bethel",
+    "ice cream cakes Mt. Bethel",
     "570-897-7681",
   ],
   authors: [{ name: "Kelly's Ice Cream" }],
@@ -61,21 +61,21 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://kellysicecream.com",
     siteName: "Kelly's Ice Cream",
-    title: "Kelly's Ice Cream | Mount Bethel, PA",
+    title: "Kelly's Ice Cream | Mt. Bethel, PA",
     description:
-      "Est. 1990. Serving sundaes and smiles! 50+ hard ice cream flavors made on-site, fresh grill favorites, and cakes on scenic Route 611 in Mount Bethel, PA.",
+      "Est. 1990. Serving sundaes and smiles! 50+ hard ice cream flavors made on-site, fresh grill favorites, and cakes on scenic Route 611 in Mt. Bethel, PA.",
     images: [
       {
         url: "/og-image.jpg",
         width: 1200,
         height: 630,
-        alt: "Kelly's Ice Cream - Est. 1990 Mount Bethel PA - Serving sundaes and smiles!",
+        alt: "Kelly's Ice Cream - Est. 1990 Mt. Bethel PA - Serving sundaes and smiles!",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Kelly's Ice Cream | Mount Bethel, PA",
+    title: "Kelly's Ice Cream | Mt. Bethel, PA",
     description:
       "Est. 1990. 50+ hard ice cream flavors made on-site, fresh grill favorites, and sundaes on Route 611.",
     images: ["/og-image.jpg"],
@@ -105,7 +105,7 @@ export default function RootLayout({
     name: BUSINESS_INFO.name,
     legalName: BUSINESS_INFO.legalName,
     description:
-      "Handcrafted homemade ice cream made on-site with 50+ hard flavors, full lunch and dinner grill, and custom ice cream cakes on Route 611 in Mount Bethel, PA.",
+      "Handcrafted homemade ice cream made on-site with 50+ hard flavors, full lunch and dinner grill, and custom ice cream cakes on Route 611 in Mt. Bethel, PA.",
     image: "https://kellysicecream.com/og-image.jpg",
     logo: "https://kellysicecream.com/kellys-logo-circle.png",
     telephone: BUSINESS_INFO.phone,
